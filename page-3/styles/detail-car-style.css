@@ -527,7 +527,7 @@
 
     .card-1-item {
         display: flex;
-        justify-content: space-between;
+        justify-content: center;
         align-items: baseline;
         flex-wrap: wrap;
         gap: 2rem;
