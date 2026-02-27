@@ -188,14 +188,9 @@
 
     .card-1-container {
         justify-content: center;
-        /* gap: 1rem; */
     }
 
-    /* .card-1-info{
-    flex-direction: column;
-    justify-content: center;
-    gap: 1rem;
-} */
+ 
     .card-1-item {
         flex-direction: column;
         justify-content: center;
@@ -272,4 +267,23 @@
         width: 100%;
     }
 
+}
+
+
+
+@media screen and (orientation: landscape) and (max-width:767px) {
+    .hero-item-1{
+        width: 100%;
+    }
+    .preview-info div{
+        width: 30%;
+        justify-content: center;
+        align-items: center;
+    }
+    .card-2-item div{
+        width: 100%;
+        
+    }
+    
+ 
 }

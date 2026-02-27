@@ -245,16 +245,12 @@
 
     .main-content {
         display: flex;
-        /* flex-direction: column; */
         justify-content: space-between;
         padding: 2rem;
         gap: 2rem;
-        /* flex: 1 1 80%; */
     }
 
-    /* .main-content div{
-        width: 80%;
-    } */
+    
 
     .content-item-1 {
         display: flex;
@@ -354,14 +350,12 @@
         display: flex;
         justify-content: space-between;
         align-items: center;
-        /* gap: 3rem; */
     }
 
     .type-1 {
         display: flex;
         justify-content: space-between;
         align-items: center;
-        /* gap: 2rem; */
         width: 42%;
     }
 
@@ -506,6 +500,7 @@
 
     .card-1-container {
         display: flex;
+        justify-content: center;
         flex-direction: column;
         gap: 2rem;
     }
