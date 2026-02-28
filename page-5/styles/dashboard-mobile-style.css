@@ -1,0 +1,289 @@
+@media screen and (max-width:767px) {
+
+    body {
+        display: grid;
+        grid-template-columns: 1fr;
+        grid-template-rows: auto 1fr auto auto;
+        grid-template-areas:
+            "header"
+            " main"
+            "aside"
+            "footer";
+    }
+
+    .nav-menu {
+        display: flex;
+        justify-content: space-between;
+        width: 100%;
+        color: #90A3BF;
+    }
+
+    .nav-menu i {
+        font-size: 2rem;
+    }
+
+    nav {
+        flex-direction: column;
+        padding: 2rem 1rem;
+
+    }
+
+    .nav-logo-container {
+        flex-direction: column;
+        gap: 1rem;
+        width: 100%;
+        justify-content: space-between;
+    }
+
+    .nav-logo {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        width: 100%;
+    }
+
+    .nav-logo img {
+        display: none;
+    }
+
+    .nav-logo h1 {
+        font-size: 2rem;
+    }
+
+    .nav-search-container {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 2%;
+        width: 100%;
+
+    }
+
+    .nav-search-2-container {
+        display: none;
+    }
+
+    .nav-search-box {
+        flex: 1;
+        border-radius: 0.5rem;
+        padding: 0.8rem;
+        gap: 0.2rem;
+    }
+
+    .nav-search-box img {
+        display: none;
+    }
+
+    .nav-filter {
+        display: flex;
+        align-items: center;
+        padding: 0.8rem;
+        border: 1px solid #C3D4E966;
+        border-radius: 0.5rem;
+    }
+
+    .nav-icons {
+        display: none;
+    }
+
+
+    /* ==================
+            Main
+     =================== */
+    main {
+        display: grid;
+        grid-template-columns: 1fr;
+        grid-template-rows: auto;
+        gap: 1rem;
+        padding: 1rem;
+        background-color: #F6F7F9;
+    }
+
+    .map-1 {
+        display: none;
+    }
+
+    .map-2 {
+        display: flex;
+        width: 100%;
+    }
+    .item-1-child span>p{
+        font-size: 0.8rem;
+    }
+    .item-1-child span>h1{
+        font-size: 1rem;
+    }
+    .details-item-1 p{
+        font-size: 0.8rem;
+    }
+
+    .rental-form-container {
+        display: flex;
+        flex-direction: column;
+        gap: 1rem;
+
+    }
+
+    .rental-form {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-between;
+        gap: 2rem;
+
+    }
+
+    .rental-form-title {
+        display: flex;
+        gap: 1rem;
+        align-items: center;
+
+    }
+
+    .rental-form-item {
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        gap: 1rem;
+        flex-wrap: wrap;
+        width: 100%;
+        font-weight: bold;
+    }
+
+    .rental-input-box {
+        display: flex;
+        align-items: center;
+        flex-wrap: wrap;
+        justify-content: space-between;
+        gap: 1rem;
+        flex: 1;
+        background-color: #F6F7F9;
+        border-radius: 0.8rem;
+        padding: 1.3rem 2rem;
+        font-weight: bold;
+        color: #90A3BF;
+
+    }
+
+    .rental-input-box input {
+        display: flex;
+        flex: 1;
+        border: none;
+        outline: none;
+        background-color: transparent;
+        font-weight: bold;
+        color: #90A3BF;
+
+    }
+
+    .rental-input-box input::placeholder {
+        font-weight: bold;
+        color: #90A3BF;
+    }
+
+    .details-price span>h2,
+    h1 {
+        font-size: 1.1rem;
+    }
+
+    /* .item-1-child span>h1 {
+        font-size: 1.1rem;
+    } */
+
+    .hero-preview-container {
+        display: none;
+    }
+
+    .top-item-1 {
+        flex-direction: column;
+    }
+
+    .top-chart {
+        width: 100%;
+    }
+
+    .top-details {
+        width: 100%;
+    }
+
+    .recent-title h2 {
+        font-size: 1rem;
+    }
+
+    .rental-price h3 {
+        font-size: 1rem;
+    }
+
+    .rental-price p {
+        font-size: 0.8rem;
+    }
+
+    .rental-price {
+        gap: 0.1rem;
+    }
+
+    .recent-rental-container {
+        width: 100%;
+        padding: 1rem;
+    }
+
+    .recent-item {
+        padding: 0;
+    }
+
+    .rental-img {
+        gap: 0.2rem;
+    }
+}
+
+
+
+
+
+
+
+@media screen and (min-width:768px) and (max-width:1023px) {
+
+    body {
+        display: grid;
+        grid-template-columns: 1fr;
+        grid-template-rows: auto;
+        grid-template-areas:
+            "header"
+            "main"
+            "aside";
+    }
+
+    nav {
+        flex-wrap: wrap;
+        flex-direction: column;
+        padding: 3rem;
+    }
+
+    .nav-logo-container {
+        flex-direction: column;
+        gap: 2rem;
+        width: 100%;
+    }
+
+    .nav-search-box {
+        width: 40rem;
+    }
+
+    main {
+        grid-template-columns: 1fr;
+    }
+
+    .location,
+    .date,
+    .time {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        gap: 1.5rem;
+    }
+
+    .location,
+    .time {
+        padding: 0 3.5rem;
+    }
+}
