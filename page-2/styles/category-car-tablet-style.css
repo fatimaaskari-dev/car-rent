@@ -70,6 +70,9 @@
         gap: 2rem;
         justify-content: center;
     }
+    .card-1{
+        height: 23rem;
+    }
 
     .card-2-item {
         justify-content: center;
