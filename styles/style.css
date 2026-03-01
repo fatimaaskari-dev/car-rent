@@ -38,7 +38,29 @@ footer {
 header {
     display: flex;
     flex-direction: column;
-
+}
+.login-btn{
+    background-color: #000;
+    padding: 1rem 2rem;
+    display: flex;
+    justify-content: space-between;
+}
+.login-btn a{
+    text-decoration: none;
+}
+.login-btn button{
+    padding: 1rem 3rem;
+    background-color: #3563E9;
+    color: #fff;
+    border: none;
+    border-radius: 0.2rem;
+    font-weight: bold;
+    transition: all 0.75s;
+    cursor: pointer;
+}
+.login-btn button:hover{
+    background-color: #90A3BF;
+    color: #000;
 }
 
 nav {
