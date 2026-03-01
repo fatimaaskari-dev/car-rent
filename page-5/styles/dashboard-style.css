@@ -67,6 +67,9 @@ nav {
     font-weight: bold;
     color: #3563E9;
 }
+.nav-logo a{
+    text-decoration: none;
+}
 
 .nav-logo img {
     display: none;
